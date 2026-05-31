@@ -1,0 +1,4 @@
+Model,MSE,RMSE,R2
+Linear,4.3957,2.0966,0.1347
+Polynomial (d=5),1.6239,1.2743,0.6803
+"Lasso (d=5, lambda=1e-5)",1.6311,1.2771,0.6789
